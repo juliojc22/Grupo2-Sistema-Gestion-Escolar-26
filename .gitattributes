@@ -61,6 +61,10 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+###############################################################################
+# Configuración del lenguaje principal C# en GitHub
+###############################################################################
 #*.cs linguist-language=CSharp
 #*.html -linguist-detectable
 #*.cshtml -linguist-detectable
