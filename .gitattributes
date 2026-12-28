@@ -65,7 +65,7 @@
 ###############################################################################
 # Configuración del lenguaje principal C# en GitHub
 ###############################################################################
-#*.cs linguist-language=CSharp
-#*.html -linguist-detectable
-#*.cshtml -linguist-detectable
-#*.razor -linguist-detectable
+*.cs linguist-language=CSharp
+*.html -linguist-detectable
+*.cshtml -linguist-detectable
+*.razor -linguist-detectable
