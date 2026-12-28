@@ -61,3 +61,7 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+#*.cs linguist-language=CSharp
+#*.html -linguist-detectable
+#*.cshtml -linguist-detectable
+#*.razor -linguist-detectable
